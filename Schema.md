@@ -1,6 +1,13 @@
 # Database Schema
 ## events
-|    Column     | Second Header | Second Header | 
+|    Column Name    | Data Type | Details | 
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| id   | integer  | not null, primary key  |
+| title  | string  | not null  |
+| user_id  | integer  | not null  |
+| category  | string  | optional  |
+| type  | string  | optional  |
+| organizer  | string  | not null  |
+| name  | string  | not null  |
+| name  | string  | not null  |
+| name  | string  | not null  |
