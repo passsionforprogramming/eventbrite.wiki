@@ -213,6 +213,15 @@
 | id   | integer  | not null, primary key  |
 | owner_id  | string  | not null indexed unique  |
 
+## Followers
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| follower_id  | integer  | not null  |
+| following_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 
 
