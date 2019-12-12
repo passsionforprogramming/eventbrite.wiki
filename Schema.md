@@ -82,6 +82,7 @@
 | donation  | boolean  | not null  |
 | description  | text  | optional  |
 | type  | string  | not null  |
+| price  | float  | not null  |
 | batch_id  | integer  | not null  |
 | created_at  | timestamp | not null  |
 | updated_at  | timestamp  | not null  |
@@ -97,6 +98,7 @@
 | absorb_fees | boolean  | not null  |
 | visibility | string  | not null  |
 | quantity | integer  | not null  |
+| price  | float  | not null  |
 | min_num_tickets_sold | integer  | not null  |
 | max_num_tickets_sold | integer  | not null  |
 | sales_channel | string  | not null  |
