@@ -19,6 +19,7 @@
 | status | string  | not null  |
 | sold | float  | not null  |
 | gross | float  | not null  |
+| views | float  | not null  |
 | created_at  | timestamp | not null  |
 | updated_at  | timestamp  | not null  |
 
