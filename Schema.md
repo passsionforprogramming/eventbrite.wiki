@@ -99,7 +99,6 @@
 | sale_end_time  | datetime | not null  |
 | visibility | string  | not null  |
 | absorb_fees | boolean  | not null  |
-| visibility | string  | not null  |
 | quantity | integer  | not null  |
 | price  | float  | not null  |
 | min_num_tickets_sold | integer  | not null  |
