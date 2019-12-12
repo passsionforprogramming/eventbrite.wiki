@@ -19,6 +19,9 @@
 | status | string  | not null  |
 | sold | float  | not null  |
 | gross | float  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Location
 |    Column Name    | Data Type | Details | 
@@ -33,6 +36,9 @@
 | online  | boolean  | default: false  |
 | To_be_announced  | boolean  | default: false  |
 | event_id   | integer  | indexed key |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 
 ## Tags
@@ -41,6 +47,9 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | event_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Videos
 |    Column Name    | Data Type | Details | 
@@ -48,6 +57,9 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | event_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Images
 |    Column Name    | Data Type | Details | 
@@ -55,6 +67,9 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | event_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Tickets
 |    Column Name    | Data Type | Details | 
@@ -68,6 +83,9 @@
 | description  | text  | optional  |
 | type  | string  | not null  |
 | batch_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Batches
 |    Column Name    | Data Type | Details | 
@@ -82,6 +100,9 @@
 | min_num_tickets_sold | integer  | not null  |
 | max_num_tickets_sold | integer  | not null  |
 | sales_channel | string  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Likes
 |    Column Name    | Data Type | Details | 
@@ -89,6 +110,9 @@
 | id   | integer  | not null, primary key  |
 | event_id  | string  | not null  |
 | user_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Collections
 |    Column Name    | Data Type | Details | 
@@ -96,6 +120,9 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | user_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Favorited_Events
 |    Column Name    | Data Type | Details | 
@@ -103,6 +130,9 @@
 | id   | integer  | not null, primary key  |
 | event_id  | integer  | not null  |
 | collection_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Contacts
 |    Column Name    | Data Type | Details | 
@@ -110,13 +140,76 @@
 | id   | integer  | not null, primary key  |
 | user_id  | integer  | not null  |
 | contact_id  | integer  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 ## Users
 |    Column Name    | Data Type | Details | 
 | ------------- | ------------- | ------------- |
 | id   | integer  | not null, primary key  |
-| user_id  | integer  | not null  |
-| contact_id  | integer  | not null  |
+| email  | string  | not null indexed unique  |
+| session_token  | string  | not null indexed  |
+| password_digest  | string  | not null  |
+| profile_image_url  | string  | optional  |
+| prefix  | string  | optional  |
+| first_name  | string  | optional  |
+| last_name  | string  | optional  |
+| home_phone  | string  | optional  |
+| cell_phone  | string  | optional  |
+| job_title  | string  | optional  |
+| company  | string  | optional  |
+| website  | string  | optional  |
+| blog  | string  | optional  |
+| home_address_1  | string  | optional  |
+| home_address_2  | string  | optional  |
+| home_city  | string  | optional  |
+| home_zip  | string  | optional  |
+| home_country  | string  | optional  |
+| home_state  | string  | optional  |
+| billing_address_1  | string  | optional  |
+| billing_address_2  | string  | optional  |
+| billing_city  | string  | optional  |
+| billing_zip  | string  | optional  |
+| billing_country  | string  | optional  |
+| billing_state  | string  | optional  |
+| shipping_address_1  | string  | optional  |
+| shipping_address_2  | string  | optional  |
+| shipping_city  | string  | optional  |
+| shipping_zip  | string  | optional  |
+| shipping_country  | string  | optional  |
+| shipping_state  | string  | optional  |
+| work_address_1  | string  | optional  |
+| work_address_2  | string  | optional  |
+| work_city  | string  | optional  |
+| work_zip  | string  | optional  |
+| work_country  | string  | optional  |
+| work_state  | string  | optional  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+| interests  | string  | array  |
+
+
+## Email Preferences
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| user_id  | string  | not null indexed unique  |
+| features | boolean  | not null indexed  |
+| friends_buy_tickets  | boolean | not null  |
+| sales  | boolean  | optional  |
+| reminders_liked  | boolean  | optional  |
+| tips_organizing_events  | boolean  | optional  |
+| reminders_my_next_event  | boolean  | optional  |
+| order_notifications  | boolean  | optional  |
+| prefix  | string  | optional  |
+
+
+## Credit Cards
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| owner_id  | string  | not null indexed unique  |
 
 
 
