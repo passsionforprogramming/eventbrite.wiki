@@ -16,6 +16,9 @@
 | image_url  | string  | optional  |
 | description  | text  | optional  |
 | published | boolean  | not null  |
+| status | string  | not null  |
+| sold | float  | not null  |
+| gross | float  | not null  |
 
 ## Location
 |    Column Name    | Data Type | Details | 
@@ -29,6 +32,7 @@
 | zip  | integer  | optional  |
 | online  | boolean  | default: false  |
 | To_be_announced  | boolean  | default: false  |
+| event_id   | integer  | indexed key |
 
 
 ## Tags
@@ -74,6 +78,49 @@
 | visibility | string  | not null  |
 | absorb_fees | boolean  | not null  |
 | visibility | string  | not null  |
+| quantity | integer  | not null  |
+| min_num_tickets_sold | integer  | not null  |
+| max_num_tickets_sold | integer  | not null  |
+| sales_channel | string  | not null  |
+
+## Likes
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| event_id  | string  | not null  |
+| user_id  | integer  | not null  |
+
+## Collections
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| name  | string  | not null  |
+| user_id  | integer  | not null  |
+
+## Favorited_Events
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| event_id  | integer  | not null  |
+| collection_id  | integer  | not null  |
+
+## Contacts
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| user_id  | integer  | not null  |
+| contact_id  | integer  | not null  |
+
+## Users
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| user_id  | integer  | not null  |
+| contact_id  | integer  | not null  |
+
+
+
+
 
 
 
