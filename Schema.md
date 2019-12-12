@@ -58,6 +58,7 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | event_id  | integer  | not null  |
+| vid_url  | string  | not null  |
 | created_at  | timestamp | not null  |
 | updated_at  | timestamp  | not null  |
 
@@ -67,6 +68,7 @@
 | ------------- | ------------- | ------------- |
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
+| image_url  | string  | not null  |
 | event_id  | integer  | not null  |
 | created_at  | timestamp | not null  |
 | updated_at  | timestamp  | not null  |
