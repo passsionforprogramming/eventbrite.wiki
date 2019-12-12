@@ -1,1 +1,3 @@
 Welcome to the eventbrite wiki!
+
+https://github.com/passsionforprogramming/eventbrite/wiki/Schema[Schema]
