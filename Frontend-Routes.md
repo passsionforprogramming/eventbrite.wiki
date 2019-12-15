@@ -15,16 +15,33 @@ The following routes, defined in App, will render components between NavBar an F
     * index
 * /event/createEvent
      * Create Event
-* /u/tickets
+* /tickets
      * UsersTickets
 * /events/
     * Events
-* /u/managedEvents
+* /managedEvents
     * ManagedEvents
-* /u/likes
+* /likes
     * Likes
 *  /browseEvents
      * BrowseEvents
+*  /collections
+     * CollectionIndex
+           * CollectionItems
+* /interests
+    * Interests
+          *InterestItems
+* /orders
+    * Orders
+* /interests
+    * Interests
+* /reports
+    * Reports
+* /campaigns
+    * Campaigns
+
+
+
 
 
 
