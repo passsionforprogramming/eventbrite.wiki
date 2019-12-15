@@ -6,3 +6,9 @@ https://github.com/passsionforprogramming/eventbrite/wiki/Sample-State-Shape[Sam
 
 https://github.com/passsionforprogramming/eventbrite/wiki/Frontend-Routes[Frontend Routes]
 
+https://github.com/passsionforprogramming/eventbrite/wiki/Backend-Routes[Backend Routes]
+
+https://github.com/passsionforprogramming/eventbrite/wiki/MVP-List[MVP List]
+
+
+
