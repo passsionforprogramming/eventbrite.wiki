@@ -224,6 +224,17 @@
 | created_at  | timestamp | not null  |
 | updated_at  | timestamp  | not null  |
 
+## Campaigns
+|    Column Name    | Data Type | Details | 
+| ------------- | ------------- | ------------- |
+| id   | integer  | not null, primary key  |
+| name  | string  | not null  |
+| subject  | string  | not null  |
+| from  | string  | not null  |
+| reply_address  | string  | not null  |
+| created_at  | timestamp | not null  |
+| updated_at  | timestamp  | not null  |
+
 
 
 
