@@ -230,6 +230,9 @@
 | id   | integer  | not null, primary key  |
 | name  | string  | not null  |
 | subject  | string  | not null  |
+| event_id  | integer | not null  |
+| image_url  | string  | not null  |
+| email_text  | text  | not null  |
 | from  | string  | not null  |
 | reply_address  | string  | not null  |
 | created_at  | timestamp | not null  |
