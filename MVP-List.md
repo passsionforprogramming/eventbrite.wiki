@@ -12,7 +12,14 @@ Haply, an eventbrite clone, that allows users to create events, create tickets, 
 * Users can create tickets, update tickets, delete tickets
 * Users can view events by location and browse events. Users can search for tickets.
 
-## 3. Likes, Collections, Favorited Events. 12/23/2019
+## 3. Likes, Collections, Favorited Events. (12/23/2019) 2 days
 * Users can like events
 * Users can add events to their favorites
 * Users can add events to their collections
+
+## 4. Dashboard, Profile, search for and browse events (12/25/2019) 2 days
+* Users have a private dashboard to create tickets, events, and search for and browse events
+
+## 5. Payment Processing, Styling, email Campaigns (12/25/2019) 4 days
+* Payment Processing is set up. Website is fully styled and email campaign is setup.
+
